@@ -1,0 +1,102 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+/* Blue Navigation */
+.navbar {
+    height: 72px;
+    background: #1558e8;
+
+    display: flex;
+    align-items: center;
+    padding-left: 14%;
+}
+
+.home-btn {
+    width: 114px;
+    height: 46px;
+
+    background: white;
+    color: #1558e8;
+
+    text-decoration: none;
+    border-radius: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Confirmation Message */
+.confirmation {
+    height: 354px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.thank-you {
+    color: #ff3470;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.confirmation h1 {
+    font-size: 40px;
+    font-weight: 800;
+    color: #2b2b2b;
+}
+
+/* Footer */
+footer {
+    height: 83px;
+    background: #1c1c20;
+    color: #999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    .navbar {
+        padding-left: 20px;
+    }
+
+    .confirmation {
+        padding: 20px;
+    }
+
+    .confirmation h1 {
+        font-size: 24px;
+    }
+
+    .thank-you {
+        font-size: 13px;
+    }
+
+    footer {
+        font-size: 12px;
+        text-align: center;
+        padding: 10px;
+    }
+}

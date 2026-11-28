@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enquiry Confirmation</title>
+
+    <link rel="stylesheet" href="success.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="first.html" class="home-btn">Home</a>
+    </nav>
+
+    <!-- Confirmation Section -->
+    <section class="confirmation">
+
+        <p class="thank-you">THANK YOU FOR ENQUIRY</p>
+
+        <h1>
+            YOUR ENQUIRY ID : <span id="enquiryId"></span>
+        </h1>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        All rights reserved | Design by Qmarksoft.
+    </footer>
+
+    <script>
+        let params = new URLSearchParams(window.location.search);
+
+        let id = params.get("id");
+
+        document.getElementById("enquiryId").textContent = id;
+    </script>
+
+</body>
+</html>
